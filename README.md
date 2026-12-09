@@ -389,6 +389,8 @@ git fetch --prune               # 삭제된 원격 브랜치 참조 정리
 git branch -d feature/login     # 로컬 작업 브랜치 삭제
 ```
 
+PR을 연 뒤에는 **Files changed** 탭에서 의도한 파일만 바뀌었는지 확인한다.
+
 ### 포크(fork) 저장소에서 주의할 점
 
 포크에서 PR을 열면 GitHub이 **base를 원본 저장소로 기본 설정**한다.
